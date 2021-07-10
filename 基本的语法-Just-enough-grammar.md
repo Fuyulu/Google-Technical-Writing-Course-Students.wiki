@@ -108,7 +108,8 @@
 比如，注意下文中的过渡词是如果连接以及承载上下文的:
 >Juan is a wonderful coder. **However**, he rarely writes sufficient tests. **For example**, Juan coded a 5,000 line FFT package that contained only a single 10-line unit test.
 ### 练习 Exercise
+
 填写合适的过渡词：
-Barbara typically studies problems for a long time before writing the first line of code. <u>However</u> she spontaneously coded a method the other day when she was suddenly inspired.
+>Barbara typically studies problems for a long time before writing the first line of code. <u>However</u> she spontaneously coded a method the other day when she was suddenly inspired.
 
 
