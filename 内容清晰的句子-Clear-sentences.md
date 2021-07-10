@@ -1,5 +1,5 @@
 
-喜剧作家追求最有趣的内容，恐怖作家争取最恐怖的内容，技术作家追求最清晰的内容。对于技术写作，内容明确优先于其他一切规则。本单元介绍了可以使句子清晰明了的方法。
+喜剧作家追求最有趣的内容，恐怖作家追求最惊悚的内容，技术作家追求最准确的内容。对于技术写作，内容清晰明确优先于其他一切规则。本单元介绍可以使句子清晰明确的方法。
 ## 选择有力的动词 Choose strong verbs
 许多技术作家相信动词是一个句子最重要的部分。选择了正确的动词，句子剩余的部分自然水到渠成。遗憾的是，一些作者只是复用一小部分温和动词，这就好比每天给客人提供受潮的饼干和焉软的生菜。挑选正确的动词会耗费点时间但是会产生更令人满意的结果。
 
@@ -9,11 +9,11 @@
 * happen
 
 思考如何加强以下句子的弱动词使句子内容更吸引人：
-Weak verb|Strong Verb
+Weak verb| Strong Verb
 -----------|------------
-The error **occurs** when clicking the Submit button.|Clicking the Submit button **triggers** the error.
+The error **occurs** when clicking the Submit button.| Clicking the Submit button **triggers** the error.
 This error message **happens** when...|The system **generates** this error message when...
-We **are** very careful to ensure...|We carefully **ensure**...\
+We **are** very careful to ensure...|We carefully **ensure**…\
 
 许多作者依赖 *be* 动词变位就好像是橱柜上仅有的调味品。撒点不一样的动词让你的文章变得更开胃。有时 *be* 动词变位也是一个最佳选择，所以也没必要取消写作中所有 *be* 动词的使用。
 
