@@ -13,7 +13,7 @@ Weak verb| Strong Verb
 -----------|------------
 The error **occurs** when clicking the Submit button.| Clicking the Submit button **triggers** the error.
 This error message **happens** when...|The system **generates** this error message when...
-We **are** very careful to ensure...|We carefully **ensure**…\
+We **are** very careful to ensure...|We carefully **ensure**…
 
 许多作者依赖 *be* 动词变位就好像是橱柜上仅有的调味品。撒点不一样的动词让你的文章变得更开胃。有时 *be* 动词变位也是一个最佳选择，所以也没必要取消写作中所有 *be* 动词的使用。
 
