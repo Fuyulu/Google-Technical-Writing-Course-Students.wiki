@@ -23,7 +23,7 @@ We **are** very careful to ensure...|We carefully **ensure**…
 * 句子中不准确或者缺失的施动者
 * 被动语句
 
-### 练习 Exercise
+### *练习 Exercise*
 通过修改动词明确下文句子内容。在此过程中，你可以随意重新排列句子并且新增，修改或者删除单词：
 1. When a variable declaration doesn't have a datatype, a compiler error happens.
 
@@ -57,7 +57,7 @@ We **are** very careful to ensure...|We carefully **ensure**…
 用有意义的主语（比如**clients**) 代替 “There is" 会让读者感到语义更明确：
 >Clients might not receive the updates in sequential order.
 
-### 练习 Exercise
+### *练习 Exercise*
 通过删除以下句子的**There is** 使其内容更明确，也可以重构，增添，修改或者删除其他单词：
 1. There is a lot of overlap between X and Y.
 2. There is no creator stack for the main thread.
