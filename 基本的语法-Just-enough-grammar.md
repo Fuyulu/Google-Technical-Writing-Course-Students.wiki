@@ -1,4 +1,4 @@
-本文译自 [Google Technical Writing Course](https://developers.google.cn/tech-writing/one/just-enough-grammar)
+*本文译自* [*Google Technical Writing Course*](https://developers.google.cn/tech-writing/one/just-enough-grammar)
 
 本课程提供了一些基本的语法有助于了解后续的课程内容。如果你已经有相关知识，可以进行词汇 word 课程学习。
 
@@ -114,4 +114,4 @@
 填写合适的过渡词：
 >Barbara typically studies problems for a long time before writing the first line of code. <u>However</u> she spontaneously coded a method the other day when she was suddenly inspired.
 
-
+**下一篇：**[词汇 Words](https://github.com/Fuyulu/Google-Technical-Writing-Course-Students/wiki/%E8%AF%8D%E6%B1%87-Words)
