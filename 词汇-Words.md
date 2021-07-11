@@ -1,6 +1,5 @@
 *本文译自* [*Google Technical Writing Course*](https://developers.google.cn/tech-writing/one/words)
 
-# 词汇 Words
 通过广泛的文档研究，我们发现世界上最好的句子主要由词汇构成。
 
 ## 定义新的或陌生的术语 Define new or unfamiliar terms
