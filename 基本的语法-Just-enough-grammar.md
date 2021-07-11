@@ -1,3 +1,5 @@
+本文译自 [Google Technical Writing Course](https://developers.google.cn/tech-writing/one/just-enough-grammar)
+
 本课程提供了一些基本的语法有助于了解后续的课程内容。如果你已经有相关知识，可以进行词汇 word 课程学习。
 
 为了简洁，本单元走了一些捷径；语法相关话题比本篇文章所介绍的要复杂得多。
