@@ -20,7 +20,7 @@
 >The late 1950s was a key era for programming languages. IBM introduced Fortran in 1957. John McCarthy invented Lisp the following year. Consequently, by the late 1950s, programmers could solve problems iteratively or recursively.
 
 
-### 练习 Exercise
+### *练习 Exercise*
 将下文冗长的句子转化为一系列短句。不要过度修改，仅把单个长句修改为多个。
 >In bash, use the if, then, and fi statements to implement a simple conditional branching block in which the if statement evaluates an expression, the then statement introduces a block of statements to run when the if expression is true, and the fi statement marks the end of the conditional branching block.
 **Revise**:
@@ -37,7 +37,7 @@ To alter the usual flow of a loop, call one of the following statements:
 * `break`, which hops you out of the current loop. 
 * `continue`, which skips past the remainder of the current iteration of the current loop. 
 
-### 练习 Exercise
+### *练习 Exercise*
 将以下长句重构为简短清晰的句子。确保你的答案包含一个列表：
 1. To get started with the Frambus app, you must first find the app at a suitable store, pay for it using a valid credit or debit card, download it, configure it by assigning a value for the Foo variable in the /etc/Frambus file, and then run it by saying the magic word twice.
 2. KornShell was invented by David Korn in 1983, then a computer scientist at Bell Labs, as a superset of features, enhancements, and improvements over the Bourne Shell (which it was backwards compatible with), which was invented by Stephen Bourne in 1977 who was also a computer scientist at Bell Labs.
