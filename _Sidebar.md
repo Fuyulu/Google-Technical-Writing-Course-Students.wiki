@@ -1,4 +1,4 @@
-## 总览 Overview of technical writing courses
+## 总览 Overview
   * [课程总览 Overview](https://github.com/Fuyulu/Google-Technical-Writing-Course-Students/wiki/%E6%8A%80%E6%9C%AF%E5%86%99%E4%BD%9C%E8%AF%BE%E7%A8%8B%E6%80%BB%E8%A7%88-Overview-of-technical-writing-courses)
 
 ## 课程一 Technical Writing One
