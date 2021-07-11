@@ -2,7 +2,7 @@
 
 标题|概要|课前|课中
 -------|-------------|--------------|-------------
-[课程一](https://github.com/Fuyulu/Google-Technical-Writing-Course/wiki/%E7%AE%80%E4%BB%8B-Introduction/_edit)|学习技术写作核心基础。学习本课程后再开始其他课程。|2小时|2到2.5小时
+[课程一](https://github.com/Fuyulu/Google-Technical-Writing-Course-Students/wiki/%E7%AE%80%E4%BB%8B-Introduction)|学习技术写作核心基础。学习本课程后再开始其他课程。|2小时|2到2.5小时
 课程二|练习四种主题的技术写作。|1小时|2到2.5小时
 
 课前模块介绍课程主题；课中模块帮助学习者结合理论进行实操。
