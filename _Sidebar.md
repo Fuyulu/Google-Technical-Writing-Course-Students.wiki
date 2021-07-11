@@ -3,7 +3,7 @@
 
 ## 课程一 Technical Writing One
 
-### [简介 Introduction](https://github.com/Fuyulu/Technical-Writing/wiki/%E7%AE%80%E4%BB%8B-Introduction/_edit)
+### [课程简介 Introduction](https://github.com/Fuyulu/Google-Technical-Writing-Course-Students/wiki/%E8%AF%BE%E7%A8%8B%E7%AE%80%E4%BB%8B-Technical-Writing-One-introduction)
   * [目标受众](https://github.com/Fuyulu/Technical-Writing/wiki/%E7%AE%80%E4%BB%8B-Introduction/_edit#%E7%9B%AE%E6%A0%87%E5%8F%97%E4%BC%97-target-audience)
   * [学习目标](https://github.com/Fuyulu/Technical-Writing/wiki/%E7%AE%80%E4%BB%8B-Introduction/_edit#%E5%AD%A6%E4%B9%A0%E7%9B%AE%E6%A0%87-learning-objectives)
   * [课前和课内内容模块](https://github.com/Fuyulu/Technical-Writing/wiki/%E7%AE%80%E4%BB%8B-Introduction/_edit#%E8%AF%BE%E5%89%8D%E5%92%8C%E8%AF%BE%E5%86%85%E5%86%85%E5%AE%B9%E6%A8%A1%E5%9D%97-pre-class-and-in-class-components)
