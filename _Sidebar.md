@@ -35,3 +35,10 @@
   * [选择有力的动词](https://github.com/Fuyulu/Technical-Writing/wiki/%E5%86%85%E5%AE%B9%E6%B8%85%E6%99%B0%E7%9A%84%E5%8F%A5%E5%AD%90-Clear-sentences#%E9%80%89%E6%8B%A9%E6%9C%89%E5%8A%9B%E7%9A%84%E5%8A%A8%E8%AF%8D-choose-strong-verbs)
   * [减少there is/there are](https://github.com/Fuyulu/Technical-Writing/wiki/%E5%86%85%E5%AE%B9%E6%B8%85%E6%99%B0%E7%9A%84%E5%8F%A5%E5%AD%90-Clear-sentences#%E5%87%8F%E5%B0%91there-isthere-are)
   * [尽量减少特定形容词和副词的使用](https://github.com/Fuyulu/Technical-Writing/wiki/%E5%86%85%E5%AE%B9%E6%B8%85%E6%99%B0%E7%9A%84%E5%8F%A5%E5%AD%90-Clear-sentences#%E5%B0%BD%E9%87%8F%E5%87%8F%E5%B0%91%E7%89%B9%E5%AE%9A%E5%BD%A2%E5%AE%B9%E8%AF%8D%E5%92%8C%E5%89%AF%E8%AF%8D%E7%9A%84%E4%BD%BF%E7%94%A8-minimize-certain-adjectives-and-adverbs)
+
+### [短句 Short sentences](https://github.com/Fuyulu/Google-Technical-Writing-Course-Students/wiki/%E7%9F%AD%E5%8F%A5-Short-sentences)
+  * [每个句子专注于一个观点 Focus each sentence on a single idea](https://github.com/Fuyulu/Google-Technical-Writing-Course-Students/wiki/%E7%9F%AD%E5%8F%A5-Short-sentences#%E6%AF%8F%E4%B8%AA%E5%8F%A5%E5%AD%90%E4%B8%93%E6%B3%A8%E4%BA%8E%E4%B8%80%E4%B8%AA%E8%A7%82%E7%82%B9-focus-each-sentence-on-a-single-idea)
+  * [转化长句为列表 Convert some long sentences to lists](https://github.com/Fuyulu/Google-Technical-Writing-Course-Students/wiki/%E7%9F%AD%E5%8F%A5-Short-sentences#%E8%BD%AC%E5%8C%96%E9%95%BF%E5%8F%A5%E4%B8%BA%E5%88%97%E8%A1%A8-convert-some-long-sentences-to-lists)
+  * [删减无关的词 Eliminate or reduce extraneous words](https://github.com/Fuyulu/Google-Technical-Writing-Course-Students/wiki/%E7%9F%AD%E5%8F%A5-Short-sentences#%E5%88%A0%E5%87%8F%E6%97%A0%E5%85%B3%E7%9A%84%E8%AF%8D-eliminate-or-reduce-extraneous-words)
+  * [减少从句 Reduce subordinate clauses](https://github.com/Fuyulu/Google-Technical-Writing-Course-Students/wiki/%E7%9F%AD%E5%8F%A5-Short-sentences#%E5%87%8F%E5%B0%91%E4%BB%8E%E5%8F%A5-reduce-subordinate-clauses)
+  * [区分which 和 that](https://github.com/Fuyulu/Google-Technical-Writing-Course-Students/wiki/%E7%9F%AD%E5%8F%A5-Short-sentences#%E5%8C%BA%E5%88%86which-%E5%92%8C-that)
