@@ -23,7 +23,7 @@
 >In the **framework**, an **object** must copy any underlying **values** that the **object** wants to change. The **protos** in the **codebase** are huge, so copying the **protos** is unacceptably expensive.
 
 在编程中，你可能想到名词就是类classes和变量variables。
-### 练习 Exercise
+### *练习 Exercise*
 从下面的段落找出六个名词：
 >**C** enables **programmers** to control **pointers** and memory. Great **power** brings great **responsibility**.
 
@@ -33,7 +33,7 @@
 在先前的例子中，第一个句子 Janet 是名词，第二个句子中以代词She代替了Janet.
 下面的例子中，代词 This 代替了整个句子。
 >Most applications aren't sufficiently tested. **This** is poor engineer.
-### 练习 Exercise
+### *练习 Exercise*
 找出下面句子中的三个代词:
 >The cafeteria featured peashew butter and pluot jam on pumperye toast. Employees found **it** awesome and wished **they** could eat **this** every day.
 
@@ -56,7 +56,7 @@
 * Tina **is eating** lunch right now.
 * Tina **will eat** dinner tonight at 7:00.
 
-### 练习 Exercise
+### *练习 Exercise*
 找出下文中的动词：
 >Samantha **is coding** Operation Bullwinkle in C++. This project currently **consumes** over 80,000 lines of code. She previously **used** Python, but recently **gravitated** to C++. Samantha **leads** a team of four software engineers, which **will grow** to six software engineers next quarter.
 
@@ -71,7 +71,7 @@
 副词也不一定紧随动词:
 >Jane fixes bugs **efficiently**.
 
-### 练习 Exercise
+### *练习 Exercise*
 找出下文中的四个形容词：
 > Engineering is a **great** career for a **brilliant** mind. I know a **clever** engineer who could excel at any **intellectual** task.
 
@@ -89,7 +89,7 @@
 一些介词(by, of) 定义了其他类型的关系:
 * The C Programming Language **by** Kernighan and Richie remains popular.
 
-### 练习 Exercise
+### *练习 Exercise*
 找出下文的两个介词：
 >Parameters may optionally appear **within** a URL, **after** the path.
 
@@ -109,7 +109,7 @@
 
 比如，注意下文中的过渡词是如果连接以及承载上下文的:
 >Juan is a wonderful coder. **However**, he rarely writes sufficient tests. **For example**, Juan coded a 5,000 line FFT package that contained only a single 10-line unit test.
-### 练习 Exercise
+### *练习 Exercise*
 
 填写合适的过渡词：
 >Barbara typically studies problems for a long time before writing the first line of code. <u>However</u> she spontaneously coded a method the other day when she was suddenly inspired.
