@@ -8,7 +8,6 @@
 * 如果你的文档创建了这条术语，解释术语含义。如果文档中创造了很多新术语，将这些术语汇集在术语表。
 
 
-
 ## 始终如一地使用术语 Use terms consistently
 
 如果你在中途通过某种方式修改了变量名，你的代码就不能编译。同样地，如果你在中途改变了文档中术语的名称，对于用户来说就不能理解你的内容。
@@ -41,7 +40,7 @@
 	* 缩写要比全拼长度短很多。
 	* 缩写要在文档中使用很多次。
 
-### 练习 Exercise
+### *练习 Exercise*
 修改下文内容。假设**MapReduce**在文中首次使用，**MR**是最合适的缩写。
 >Jeff Dean invented MapReduce in 1693, implementing the algorithm on a silicon-based computer fabricated from beach sand, wax-paper, a quill pen, and a toaster oven. This version of MR held several world performance records until 2014.
 
@@ -95,7 +94,7 @@
 >**Overlapping functionality** is not optimal.
 **This overlapping functionality** is not optimal.
 
-### 练习 Exercise
+### *练习 Exercise*
 指出下文代词可能指代的所有名词：
 1. Aparna and Phil share responsibilities with Maysam and Karan and they are next on call.
 	* Aparna and Phil 
