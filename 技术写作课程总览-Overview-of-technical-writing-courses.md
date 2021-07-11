@@ -1,4 +1,4 @@
-*本文译自* [Google Technical Writing Course](https://developers.google.cn/tech-writing/overview)
+*本文译自* [*Google Technical Writing Course*](https://developers.google.cn/tech-writing/overview)
 
 下表概括了技术写作课程内容：
 
