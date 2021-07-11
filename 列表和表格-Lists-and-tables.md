@@ -60,7 +60,7 @@
 * potatoes
 * cabbages
 
-与其对比，以下列表在四项检查参数上都不平行：
+与其对比，以下列表在四项检查参数上都不属于平行结构：
 * carrots
 * potatoes
 * The summer light obscures all memories of winter.
@@ -84,7 +84,8 @@
 * The red dots represent sick trees.
 * Immature trees are represented by the blue dots.
 * The green dots represent healthy trees.
-答案是非平行结构，第一三项是主动语态，而第二项是被动语态/
+
+答案是非平行结构，第一三项是主动语态，而第二项是被动语态。
 
 ## 以祈使动词开始有序列表项 Start numbered list items with imperative verbs
 考虑以祈使动词开始有序列表项。**祈使动词**就是一个命令，比如**打开**或者**开始**。例如，注意以下平行列表是如何以祈使动词开头的：
