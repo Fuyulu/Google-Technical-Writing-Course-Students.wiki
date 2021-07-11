@@ -9,7 +9,7 @@
 ### [内容清晰的句子 Clear sentences](https://github.com/Fuyulu/Technical-Writing/wiki/%E5%86%85%E5%AE%B9%E6%B8%85%E6%99%B0%E7%9A%84%E5%8F%A5%E5%AD%90-Clear-sentences)
 
 
-# 课程二 Technical Writing Two
+## 课程二 Technical Writing Two
 
 ### [简介 Introduction]
 ### [Self-editing]
