@@ -1,5 +1,4 @@
-本文译自 [Google Technical Writing Course](https://developers.google.cn/tech-writing/one)
-# 技术写作课程一简介 Technical Writing One introduction
+*本文译自* [*Google Technical Writing Course*](https://developers.google.cn/tech-writing/one)
 
 ## 目标受众 Target audience
 你需要一点英语写作技巧（但不必达到专业作家的写作水平）来进行该课程。
@@ -45,3 +44,4 @@
 我们将一些选择性课程做了标记。这些内容不是非必要的，但是也可能会对你会很有帮助。
 
 
+**下一篇：**[基本的语法 Just enough grammar](https://github.com/Fuyulu/Google-Technical-Writing-Course-Students/wiki/%E5%9F%BA%E6%9C%AC%E7%9A%84%E8%AF%AD%E6%B3%95-Just-enough-grammar)
