@@ -9,8 +9,9 @@
 * happen
 
 思考如何加强以下句子的弱动词使句子内容更吸引人：
-Weak verb| Strong Verb
------------|------------
+
+Weak verb | Strong Verb
+----------|-----------------
 The error **occurs** when clicking the Submit button.| Clicking the Submit button **triggers** the error.
 This error message **happens** when...|The system **generates** this error message when...
 We **are** very careful to ensure...|We carefully **ensure**…
