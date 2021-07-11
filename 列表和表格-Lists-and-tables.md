@@ -42,9 +42,9 @@
 >* Code three units tests.
 >* Rewrite a design document.
 >* Review Janet's latest document.
-After work, I must do the following:
-* Wash my car without any water.
-* Dry my car without any towels.
+>After work, I must do the following:
+>* Wash my car without any water.
+>* Dry my car without any towels.
 
 ## 保持列表项平行 Keep list items parallel
 是什么划分出有效列表和缺陷列表？有效列表是平行的；缺陷列表是非平行的。所有项目罗列在一个平行结构看起来*属于*一个整体。即，一个平行列表的项目匹配以下参数：
