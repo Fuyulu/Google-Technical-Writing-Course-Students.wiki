@@ -81,4 +81,4 @@ We **are** very careful to ensure...|We carefully **ensure**…
 以上的修改是否削减了句子的魅力？是有一点，但是修改后的句子获得了准确性和可信度。
 
 
-**下一篇：**[短句](https://github.com/Fuyulu/Google-Technical-Writing-Course-Students/wiki/%E7%9F%AD%E5%8F%A5-Short-sentences)
+**下一篇：**[短句 Short sentences](https://github.com/Fuyulu/Google-Technical-Writing-Course-Students/wiki/%E7%9F%AD%E5%8F%A5-Short-sentences)
