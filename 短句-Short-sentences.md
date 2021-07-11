@@ -1,5 +1,5 @@
-本文翻译自[Google Technical Writing Course](https://developers.google.cn/tech-writing/one/short-sentences)
-# 短句 Short sentence
+*本文翻译自* [*Google Technical Writing Course*](https://developers.google.cn/tech-writing/one/short-sentences)
+
 软件工程师通常会因以下几点控制一个应用的代码行数：
 * 较短的代码通常更易读。
 * 较短的代码一般比长代码更易维护。
