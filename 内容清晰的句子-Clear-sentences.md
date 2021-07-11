@@ -1,3 +1,4 @@
+*本文译自* [*Google Technical Writing Course*](https://developers.google.cn/tech-writing/one/clear-sentences)
 
 喜剧作家追求最有趣的内容，恐怖作家追求最惊悚的内容，技术作家追求最准确的内容。对于技术写作，内容清晰明确优先于其他一切规则。本单元介绍可以使句子清晰明确的方法。
 ## 选择有力的动词 Choose strong verbs
@@ -80,4 +81,4 @@ We **are** very careful to ensure...|We carefully **ensure**…
 以上的修改是否削减了句子的魅力？是有一点，但是修改后的句子获得了准确性和可信度。
 
 
-
+**下一篇：**[短句](https://github.com/Fuyulu/Google-Technical-Writing-Course-Students/wiki/%E7%9F%AD%E5%8F%A5-Short-sentences)
