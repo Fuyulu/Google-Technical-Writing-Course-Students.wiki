@@ -1,6 +1,6 @@
 *本文译自* [*Google Technical Writing Course*](https://developers.google.cn/tech-writing/one)
 
-## 目标受众 Target audience
+## 目标读者 Target audience
 你需要一点英语写作技巧（但不必达到专业作家的写作水平）来进行该课程。
 如果你从未进行任何技术写作的训练，这门课程就非常适合你。如果你进行过写作训练，那么该课程将提供有效的知识回顾。
 
