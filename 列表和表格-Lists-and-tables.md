@@ -39,9 +39,9 @@
 
 **Rewrite:**
 >I must do the following at work today:
-* Code three units tests.
-* Rewrite a design document.
-* Review Janet's latest document.
+>* Code three units tests.
+>* Rewrite a design document.
+>* Review Janet's latest document.
 After work, I must do the following:
 * Wash my car without any water.
 * Dry my car without any towels.
