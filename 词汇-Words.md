@@ -1,3 +1,5 @@
+*本文译自* [*Google Technical Writing Course*](https://developers.google.cn/tech-writing/one/words)
+
 # 词汇 Words
 通过广泛的文档研究，我们发现世界上最好的句子主要由词汇构成。
 
@@ -104,3 +106,5 @@
 	* importing via the configuration file
 	* importing dynamically at run time
 	* both
+
+**下一篇：**[主动语态 Active voice](https://github.com/Fuyulu/Google-Technical-Writing-Course-Students/wiki/%E4%B8%BB%E5%8A%A8%E8%AF%AD%E6%80%81-Active-voice)
