@@ -1,47 +1,6 @@
-本文译自 [Google Technical Writing Course](https://developers.google.cn/tech-writing/one)
-# 技术写作课程一简介 Technical Writing One introduction
-
-## 目标受众 Target audience
-你需要一点英语写作技巧（但不必达到专业作家的写作水平）来进行该课程。
-如果你从未进行任何技术写作的训练，这门课程就非常适合你。如果你进行过写作训练，那么该课程将提供有效的知识回顾。
-
-## 学习目标 Learning objectives
-该课程提供技术写作基础。完成课程后你将学到以下知识：
-* 始终如一地使用术语—包括缩写和首字母缩略词等。
-* 识别并且消除代词歧义。
-* 主动和被动语态。
-* 转化被动语句为主动语句。
-* 辨识至少三种主动语态优于被动语态的方面。
-* 制定至少三种策略使句子更清晰更吸引人。
-* 制定至少四种策略使句子简短。
-* 明白有序和无序列表的区别。
-* 创建有帮助的列表。
-* 对段落创建有效的引导句。
-* 将每个段落内容聚焦在一个主题上。
-* 每个文档开头陈述要点。
-* 确定你的目标受众。
-* 确定您的目标受众已经掌握的知识和需要学习的内容。
-* 要明白知识的诅咒。
-* 确定和修改习语。
-* 说明文档的目的和读者群体。
-* 正确使用标点。
-* 培养初学者Markdown的能力。
-
-要成为优秀的工程师或者文档作家需要几年专注的练习。这篇文档会提升你的技术写作能力，但并不会持续将你转化为优秀的写作专家。
-
-## 课前和课内内容模块 Pre-class and in-class components
-该课程包含以下两个内容模块
-* 课前 pre-class
-* 课内 in-class 
-
-## 硬件和网络要求 Hardware and network requirements
-尽管课程主要针对笔记本和桌面设计，你可能会平板或手机上进行课程学习。如果你要进行课内学习，请注意课程包含大量打字操作。
-
-你需要联网进行课程学习。该课程无法下载。该课程不支持触摸设备（tangible media).
-
-该课程包含一些短视频，可进行选择性观看。如果要略过视频，可以选择低带宽网络连接进行课程。
-
-## 选择性单元 Optional units
-我们将一些选择性课程做了标记。这些内容不是非必要的，但是也可能会对你会很有帮助。
-
-
+[简介 Introduction](https://github.com/Fuyulu/Technical-Writing/wiki/%E7%AE%80%E4%BB%8B-Introduction/_edit)
+* [目标受众 Target audience](https://github.com/Fuyulu/Technical-Writing/wiki/%E7%AE%80%E4%BB%8B-Introduction/_edit#%E7%9B%AE%E6%A0%87%E5%8F%97%E4%BC%97-target-audience)
+* [学习目标 Learning objectives](https://github.com/Fuyulu/Technical-Writing/wiki/%E7%AE%80%E4%BB%8B-Introduction/_edit#%E5%AD%A6%E4%B9%A0%E7%9B%AE%E6%A0%87-learning-objectives)
+* [课前和课内内容模块 Pre-class and in-class components](https://github.com/Fuyulu/Technical-Writing/wiki/%E7%AE%80%E4%BB%8B-Introduction/_edit#%E8%AF%BE%E5%89%8D%E5%92%8C%E8%AF%BE%E5%86%85%E5%86%85%E5%AE%B9%E6%A8%A1%E5%9D%97-pre-class-and-in-class-components)
+* [硬件和网络要求 Hardware and network requirements](https://github.com/Fuyulu/Technical-Writing/wiki/%E7%AE%80%E4%BB%8B-Introduction/_edit#%E7%A1%AC%E4%BB%B6%E5%92%8C%E7%BD%91%E7%BB%9C%E8%A6%81%E6%B1%82-hardware-and-network-requirements)
+* [选择性单元 Optional units](https://github.com/Fuyulu/Technical-Writing/wiki/%E7%AE%80%E4%BB%8B-Introduction/_edit#%E9%80%89%E6%8B%A9%E6%80%A7%E5%8D%95%E5%85%83-optional-units)
