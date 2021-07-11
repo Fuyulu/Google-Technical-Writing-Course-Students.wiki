@@ -1,3 +1,4 @@
+本文译自 [Google Technical Writing Course](https://developers.google.cn/tech-writing/one)
 # 技术写作课程一简介 Technical Writing One introduction
 
 ## 目标受众 Target audience
