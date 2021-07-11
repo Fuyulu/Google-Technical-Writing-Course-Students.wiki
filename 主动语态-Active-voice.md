@@ -1,4 +1,4 @@
-*本文译自*[*Google Technical Writing Course*](https://developers.google.cn/tech-writing/one/active-voice)
+*本文译自* [*Google Technical Writing Course*](https://developers.google.cn/tech-writing/one/active-voice)
 
 技术写作中大部分的句子都应该是主动语态。本单元将教您操作以下内容：
 * 区分主动语态和被动语态。
