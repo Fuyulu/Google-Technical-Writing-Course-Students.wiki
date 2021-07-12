@@ -145,4 +145,4 @@ Python	|Guido van Rossum	|1994	|simplicity
 
 The following table identifies the inventor, year of invention, and key feature of three popular programming languages:
 
-**下一篇：**
+**下一篇：**[段落 Paragraphs](https://github.com/Fuyulu/Google-Technical-Writing-Course-Students/wiki/%E6%AE%B5%E8%90%BD-Paragraphs)
