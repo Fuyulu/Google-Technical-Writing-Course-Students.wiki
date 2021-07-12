@@ -72,7 +72,7 @@ We **are** very careful to ensure...|We carefully **ensure**…
 4. The `distribute` sharding function assigns keys.
 
 ## 尽量减少特定形容词和副词的使用 Minimize certain adjectives and adverbs
-形容词和副词在科幻小说和诗歌中有有令人惊叹的表现。正是形容词的功劳，使再普通不过的草（plain old grass)变得**野性（prodigal）**和**青翠（verdant）**，无生命的头发变得**光泽（ lustrous）**和**旺盛（exuberant）**。副词策马**疯狂（madly）**而**自由（freely）**地奔跑，狗**大声（loudly)**而 **凶猛（ferociously)** 地吠叫。但是，形容词和副词有时会让读者破口大骂（bark loudly and ferociously）。那是因为形容词和副词对技术文档读者来说往往定义模糊且过于主观。更糟的是，形容词和副词会让技术文档听起来像市场营销材料。思考下文一段技术文档的内容：
+形容词和副词在科幻小说和诗歌中有有令人惊叹的表现。正是形容词的功劳，使再普通不过的草（plain old grass)变得**野性（prodigal）**和**青翠（verdant）**，无生命的头发变得**光泽（ lustrous）**和**旺盛（exuberant）**。副词策马**疯狂（madly）**而**自由（freely）**地奔跑，狗 **大声（loudly)** 而 **凶猛（ferociously)** 地吠叫。但是，形容词和副词有时会让读者破口大骂（bark loudly and ferociously）。那是因为形容词和副词对技术文档读者来说往往定义模糊且过于主观。更糟的是，形容词和副词会让技术文档听起来像市场营销材料。思考下文一段技术文档的内容：
 >Setting this flag makes the application run screamingly fast.
 
 诚然，**尖叫（screamingly fast）** 吸引了读者的注意，但并不是一个好的方式。为你的技术文档读者提供真实的数据而不是营销口号。将主观的形容词和副词重构成客观的数字信息。例如：
