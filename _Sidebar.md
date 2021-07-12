@@ -50,3 +50,9 @@
   * [使用合适的标点](https://github.com/Fuyulu/Google-Technical-Writing-Course-Students/wiki/%E5%88%97%E8%A1%A8%E5%92%8C%E8%A1%A8%E6%A0%BC-Lists-and-tables#%E4%BD%BF%E7%94%A8%E5%90%88%E9%80%82%E7%9A%84%E6%A0%87%E7%82%B9-punctuate-items-appropriately)
   * [创建有用的列表](https://github.com/Fuyulu/Google-Technical-Writing-Course-Students/wiki/%E5%88%97%E8%A1%A8%E5%92%8C%E8%A1%A8%E6%A0%BC-Lists-and-tables#%E5%88%9B%E5%BB%BA%E6%9C%89%E7%94%A8%E7%9A%84%E5%88%97%E8%A1%A8-create-useful-tables)
   * [介绍每个列表和表格](https://github.com/Fuyulu/Google-Technical-Writing-Course-Students/wiki/%E5%88%97%E8%A1%A8%E5%92%8C%E8%A1%A8%E6%A0%BC-Lists-and-tables#%E4%BB%8B%E7%BB%8D%E6%AF%8F%E4%B8%AA%E5%88%97%E8%A1%A8%E5%92%8C%E8%A1%A8%E6%A0%BC-introduce-each-list-and-table)
+
+### [段落]（https://github.com/Fuyulu/Google-Technical-Writing-Course-Students/wiki/%E6%AE%B5%E8%90%BD-Paragraphs）
+  * [写一个很棒的开场句](https://github.com/Fuyulu/Google-Technical-Writing-Course-Students/wiki/%E6%AE%B5%E8%90%BD-Paragraphs#%E5%86%99%E4%B8%80%E4%B8%AA%E5%BE%88%E6%A3%92%E7%9A%84%E5%BC%80%E5%9C%BA%E5%8F%A5-write-a-great-opening-sentence)
+  * [每个段落只聚焦一个话题](https://github.com/Fuyulu/Google-Technical-Writing-Course-Students/wiki/%E6%AE%B5%E8%90%BD-Paragraphs#%E6%AF%8F%E4%B8%AA%E6%AE%B5%E8%90%BD%E5%8F%AA%E8%81%9A%E7%84%A6%E4%B8%80%E4%B8%AA%E8%AF%9D%E9%A2%98-focus-each-paragraph-on-a-single-topic)
+  * [段落不要太长或太短](https://github.com/Fuyulu/Google-Technical-Writing-Course-Students/wiki/%E6%AE%B5%E8%90%BD-Paragraphs#%E6%AE%B5%E8%90%BD%E4%B8%8D%E8%A6%81%E5%A4%AA%E9%95%BF%E6%88%96%E5%A4%AA%E7%9F%AD-dont-make-paragraphs-too-long-or-too-short)
+  * [回答是什么，为什么和如何做的问题 ](https://github.com/Fuyulu/Google-Technical-Writing-Course-Students/wiki/%E6%AE%B5%E8%90%BD-Paragraphs#%E5%9B%9E%E7%AD%94%E6%98%AF%E4%BB%80%E4%B9%88%E4%B8%BA%E4%BB%80%E4%B9%88%E5%92%8C%E5%A6%82%E4%BD%95%E5%81%9A%E7%9A%84%E9%97%AE%E9%A2%98-answer-what-why-and-how)
