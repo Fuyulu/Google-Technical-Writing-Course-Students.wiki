@@ -57,3 +57,8 @@
   * [每个段落只聚焦一个话题](https://github.com/Fuyulu/Google-Technical-Writing-Course-Students/wiki/%E6%AE%B5%E8%90%BD-Paragraphs#%E6%AF%8F%E4%B8%AA%E6%AE%B5%E8%90%BD%E5%8F%AA%E8%81%9A%E7%84%A6%E4%B8%80%E4%B8%AA%E8%AF%9D%E9%A2%98-focus-each-paragraph-on-a-single-topic)
   * [段落不要太长或太短](https://github.com/Fuyulu/Google-Technical-Writing-Course-Students/wiki/%E6%AE%B5%E8%90%BD-Paragraphs#%E6%AE%B5%E8%90%BD%E4%B8%8D%E8%A6%81%E5%A4%AA%E9%95%BF%E6%88%96%E5%A4%AA%E7%9F%AD-dont-make-paragraphs-too-long-or-too-short)
   * [回答是什么，为什么和如何做的问题 ](https://github.com/Fuyulu/Google-Technical-Writing-Course-Students/wiki/%E6%AE%B5%E8%90%BD-Paragraphs#%E5%9B%9E%E7%AD%94%E6%98%AF%E4%BB%80%E4%B9%88%E4%B8%BA%E4%BB%80%E4%B9%88%E5%92%8C%E5%A6%82%E4%BD%95%E5%81%9A%E7%9A%84%E9%97%AE%E9%A2%98-answer-what-why-and-how)
+
+### [读者 Audience](https://github.com/Fuyulu/Google-Technical-Writing-Course-Students/wiki/%E8%AF%BB%E8%80%85-Audience)
+  * [确认读者群体](https://github.com/Fuyulu/Google-Technical-Writing-Course-Students/wiki/%E8%AF%BB%E8%80%85-Audience#%E7%A1%AE%E8%AE%A4%E8%AF%BB%E8%80%85%E7%BE%A4%E4%BD%93-define-your-audience)
+  * [确认你的读者需要了解的信息](https://github.com/Fuyulu/Google-Technical-Writing-Course-Students/wiki/%E8%AF%BB%E8%80%85-Audience#%E7%A1%AE%E8%AE%A4%E4%BD%A0%E7%9A%84%E8%AF%BB%E8%80%85%E9%9C%80%E8%A6%81%E4%BA%86%E8%A7%A3%E7%9A%84%E4%BF%A1%E6%81%AF-determine-what-your-audience-needs-to-learn)
+  * [使文档迎合你的读者](https://github.com/Fuyulu/Google-Technical-Writing-Course-Students/wiki/%E8%AF%BB%E8%80%85-Audience#%E4%BD%BF%E6%96%87%E6%A1%A3%E8%BF%8E%E5%90%88%E4%BD%A0%E7%9A%84%E8%AF%BB%E8%80%85-fit-documentation-to-your-audience)
