@@ -1,6 +1,6 @@
  *本文译自* [*Google Technical Writing Course*](https://developers.google.cn/tech-writing/one/audience)
 
-该课程设计者相信您对数学接受度较好。因此本单元以一个公式开头：
+课程设计者认定读者对数学接受度较高。因此本单元以一个公式开头：
 
 `好的文档 = 读者完成任务需要的信息和技能 - 读者已有的知识和技能`
 
