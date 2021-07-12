@@ -62,3 +62,10 @@
   * [确认读者群体](https://github.com/Fuyulu/Google-Technical-Writing-Course-Students/wiki/%E8%AF%BB%E8%80%85-Audience#%E7%A1%AE%E8%AE%A4%E8%AF%BB%E8%80%85%E7%BE%A4%E4%BD%93-define-your-audience)
   * [确认你的读者需要了解的信息](https://github.com/Fuyulu/Google-Technical-Writing-Course-Students/wiki/%E8%AF%BB%E8%80%85-Audience#%E7%A1%AE%E8%AE%A4%E4%BD%A0%E7%9A%84%E8%AF%BB%E8%80%85%E9%9C%80%E8%A6%81%E4%BA%86%E8%A7%A3%E7%9A%84%E4%BF%A1%E6%81%AF-determine-what-your-audience-needs-to-learn)
   * [使文档迎合你的读者](https://github.com/Fuyulu/Google-Technical-Writing-Course-Students/wiki/%E8%AF%BB%E8%80%85-Audience#%E4%BD%BF%E6%96%87%E6%A1%A3%E8%BF%8E%E5%90%88%E4%BD%A0%E7%9A%84%E8%AF%BB%E8%80%85-fit-documentation-to-your-audience)
+
+### [文档 Documents](https://github.com/Fuyulu/Google-Technical-Writing-Course-Students/wiki/%E6%96%87%E6%A1%A3-Documents)
+  * [说明内容范围](https://github.com/Fuyulu/Google-Technical-Writing-Course-Students/wiki/%E6%96%87%E6%A1%A3-Documents#%E8%AF%B4%E6%98%8E%E5%86%85%E5%AE%B9%E8%8C%83%E5%9B%B4-state-your-documents-scope)
+  * [说明读者范围](https://github.com/Fuyulu/Google-Technical-Writing-Course-Students/wiki/%E6%96%87%E6%A1%A3-Documents#%E8%AF%B4%E6%98%8E%E8%AF%BB%E8%80%85%E8%8C%83%E5%9B%B4-state-your-audience)
+  * [预先建立你的主要观点](https://github.com/Fuyulu/Google-Technical-Writing-Course-Students/wiki/%E6%96%87%E6%A1%A3-Documents#%E9%A2%84%E5%85%88%E5%BB%BA%E7%AB%8B%E4%BD%A0%E7%9A%84%E4%B8%BB%E8%A6%81%E8%A7%82%E7%82%B9-establish-your-key-points-up-front)
+  * [为你的读者写](https://github.com/Fuyulu/Google-Technical-Writing-Course-Students/wiki/%E6%96%87%E6%A1%A3-Documents#%E4%B8%BA%E4%BD%A0%E7%9A%84%E8%AF%BB%E8%80%85%E5%86%99-write-for-your-audience)
+  * [将内容分为几个模块](https://github.com/Fuyulu/Google-Technical-Writing-Course-Students/wiki/%E6%96%87%E6%A1%A3-Documents#%E5%B0%86%E5%86%85%E5%AE%B9%E5%88%86%E4%B8%BA%E5%87%A0%E4%B8%AA%E6%A8%A1%E5%9D%97-break-your-topic-into-sections)
