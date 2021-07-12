@@ -50,3 +50,5 @@
 **为什么：** 许多人坚信平均值代表真理。但是，平均值很容易受到一些极大或极小的数据点的影响。 
 
 **如何做：** 调用 garp() 来帮助确定这些极端值数据点是否对平均值影响太大。 garp() 值相对较小时，平均值也更有意义。
+
+**下一篇：** [读者 Audience](https://github.com/Fuyulu/Google-Technical-Writing-Course-Students/wiki/%E8%AF%BB%E8%80%85-Audience)
