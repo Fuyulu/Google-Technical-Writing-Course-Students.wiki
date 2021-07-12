@@ -11,7 +11,7 @@
    problems than ksh problems.
 ```
 以上技术文本渲染显示后如下：
-## bash and ksh
+>## bash and ksh
 
 >**bash** closely resembles an older shell named **ksh**.  The key
 >*practical* difference between the two shells is as follows:
